@@ -1,0 +1,1 @@
+export { CertificateVerificationPage } from './CertificateVerificationPage';
